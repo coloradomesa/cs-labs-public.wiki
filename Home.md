@@ -5,7 +5,7 @@ create and manage issues. This is the public repo for sharing public code, recei
 
 Main resources:
 
-https://crl.coloradomesa.edu/ - main computer resource lab hub
+- https://crl.coloradomesa.edu/ - main computer resource lab hub
 
 
 Contacts:

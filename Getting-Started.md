@@ -1,1 +1,1 @@
-This page will help new admins get started working on the server...  To be written.  
+This page will help new users get started working on the server...  To be written.  

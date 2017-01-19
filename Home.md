@@ -11,6 +11,6 @@ https://crl.coloradomesa.edu/ - main computer resource lab hub
 Contacts:
 
 * Warren MacEvoy wmacevoy@coloradomesa.edu - Lab supervisor
-* Joel Cressy - jtcresy@mavs.coloradomesa.edu Lab admin
+* Joel Cressy - jtcressy@mavs.coloradomesa.edu Lab admin
 * Josh Mathews - joshfeltonm@gmail.com Assistant lab admin
 

@@ -1,12 +1,12 @@
 Welcome to the cs-labs wiki!
 
 The point of this project is for management of the CSMS (not IT) lab resources.  This is for admins or users to
-create and manage issues.
+create and manage issues. This is the public repo for sharing public code, receiving issues from users and CS Students, and informative wiki pages.
 
 Main resources:
 
 https://crl.coloradomesa.edu/ - main computer resource lab hub
-Shared google folder of documents: https://drive.google.com/drive/folders/0B5mpIoasK3FIUkR2ejU4Y0NWWDQ
+
 
 Contacts:
 

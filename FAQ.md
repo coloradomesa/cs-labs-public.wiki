@@ -1,3 +1,18 @@
+## How do I get an account in the lab?
+- You can visit our account request form on google forms by clicking [HERE](https://docs.google.com/forms/d/1jekQ4XILpgYPqwXEaEg4_rTMyxu3oPUI17K8wjlpOic)
+- A lab assistant or admin should be able to create your account and respond to you within 48 hours give/take.
+- Fill out this information, preferably with your student email so that we can verify you are a student. Sometimes we can make an exception for specific projects and grant access to users for specific groups. 
+- All you need to do is fill out as much identifying information that you can. 
+- We have a text box to describe your reasons to access the lab. Describe your project or if you just want to run a couple VMs, that's fine too. Just let us know!
+- To make sure we keep clutter to a minimum in the user directory, also give us a general idea of how long you need access to the lab. You can set this to your graduation date or the end of a semester class your project was in. 
+
+## How do I login (after creating an account)
+- We usually set you up with a temporary password that we emailed to your main email. 
+- You will need to change your password before you are able to login anywhere in the lab, so go [HERE](https://pwchange.crl.coloradomesa.edu/) to change your password (minimum 7 characters)
+- Best place to visit first is our main site: [https://crl.coloradomesa.edu/](https://crl.coloradomesa.edu/)
+- You can login to the vSphere client here: [https://vcenter.crl.coloradomesa.edu](https://vcenter.crl.coloradomesa.edu/)
+
+
 ## vSphere/vCenter is so SLOW! / I can't Login!
  - The flash version of vcenter is known to be slow and laggy, if you can, try the new html5 client.
  - If you still have problems, clear your browser cache and other browsing data. 

@@ -12,6 +12,11 @@
 - Best place to visit first is our main site: [https://crl.coloradomesa.edu/](https://crl.coloradomesa.edu/)
 - You can login to the vSphere client here: [https://vcenter.crl.coloradomesa.edu](https://vcenter.crl.coloradomesa.edu/)
 
+## Can I VPN into the CS Lab?
+- Yes you can!
+- Go to [https://crl.coloradomesa.edu/](https://crl.coloradomesa.edu/) and you'll see the "VPN Configs" menu on the navbar. Download the package appropriate for your operating system and install necessary software. 
+- Windows configs will be a full installer. It includes the OpenVPN GUI program aswell as the configuration files. Open your start menu and search for OpenVPN GUI to start using it.
+
 
 ## vSphere/vCenter is so SLOW! / I can't Login!
  - The flash version of vcenter is known to be slow and laggy, if you can, try the new html5 client.

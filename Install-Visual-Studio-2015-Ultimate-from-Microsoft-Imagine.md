@@ -10,6 +10,7 @@ Follow these steps to get into the Microsoft Imagine and install
 Open the email and follow the “Click here to complete your registration” link.
 * Complete the registration.
 * Click the “start shopping” link to get to the web store.
+* **Make Sure You Get the Right Version by Searching Below**
 * Search for “Visual Studio 2015 Enterprise” and “add to cart” followed by “checkout” (ignore the bonus offer)
 * On the order receipt page there is the key and a download link.  Have fun!
 

@@ -1,4 +1,3 @@
-# Install Visual Studio 2015 Ultimate from Microsoft Imagine
 
 Follow these steps to get into the Microsoft Imagine and install
 

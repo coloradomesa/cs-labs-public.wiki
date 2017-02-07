@@ -2,7 +2,12 @@
 
 ### Win - Home
 In Explorer, click on "Computer" (tab near the top), and then "Map Network Drive", for the network resource, type ``\\homefs.ad.coloradomesa.edu\Home\<mavuser>`` -- you can pick any handy (unused) drive letter.
-
+```cpp
+#include <iostream>
+int main() {
+    return 0;
+}
+```
 For the login, type "AD\\\<mavuser\>" for the user, and your mavpass for the password.
 
 ### Win - Courses

@@ -33,7 +33,7 @@
 
 ## How many GB of ram can i use? CPU?
  - When you use your user resource pool, by default we have it set to a max of 8GB across all VM's in that resource pool.
- - CPU usage is split up in to shares measured by "GHz" or "MHz". It's really just a proportion of available CPU time on the servers, and we have it set to a maximum of 5Ghz out of our current total of 38Ghz. 
+ - CPU usage is split up in to shares measured by "GHz" or "MHz". It's really just a proportion of available CPU time on the servers, and we have it set to a maximum of 20Ghz out of our current total of 38Ghz. This is just to prevent any singular VM from pegging the CPU usage thus causing lockouts and computational gridlock.
  - If you require more CPU time or RAM, contact a lab assistant to increase your quota.
  - **Note:** We may refuse resource increases later in a semester if too many resources are already being used. You can consult the graphs page at https://graphs.crl.coloradomesa.edu/dashboard/db/vmware-flambx-new to see if we are at (or close to) capacity. (this graphs web page also flashes by on the CSTV in front of WS118 and WS120)
 

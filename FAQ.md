@@ -1,6 +1,6 @@
 ## How do I get an account in the lab?
 - You can visit our account request form on google forms by clicking [HERE](https://docs.google.com/forms/d/1jekQ4XILpgYPqwXEaEg4_rTMyxu3oPUI17K8wjlpOic)
-- A lab assistant or admin should be able to create your account and respond to you within 48 hours give/take.
+- A lab assistant or admin should be able to create your account and respond to you within 48 hours give/take. (If it takes longer than a couple days, we apologize in advance. It's most likely because something is broken and we need to fix it before we can make new accounts)
 - Fill out this information, preferably with your student email so that we can verify you are a student. Sometimes we can make an exception for specific projects and grant access to users for specific groups. 
 - All you need to do is fill out as much identifying information that you can. 
 - We have a text box to describe your reasons to access the lab. Describe your project or if you just want to run a couple VMs, that's fine too. Just let us know!

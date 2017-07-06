@@ -40,6 +40,7 @@ spec:
 ```
 - Replace ``<your-service-name>`` with a descriptive name for your web application - All fields with this mark *must* be the same name for these three definitions to connect to each other.
 - Replace the ``host:`` field with your desired hostname. We prefer that you use a subdomain of crl.coloradomesa.edu but you can use your own domain as long as you point it's DNS record at our public IP. (get our public ip by running ``ping crl.coloradomesa.edu`` in your terminal)
+- Replace the field ``ip:`` with the internal LAN ip of your web server
 - Optionally, change the ports pointing to your server. In the service definition, ``port:`` can be anything, but  ``targetPort:`` MUST match the port on the endpoint. 
 - P.S - The path of connections follows this: ``Route -> Service -> Endpoint`` 
 4. After you have edited this file, click "Add to project" on the cloud console at the top of the page.

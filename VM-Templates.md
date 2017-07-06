@@ -15,7 +15,8 @@ For now, what we will have to offer is:
   - Server 2016 Standard x64
   - Server 2016 Datacenter x64
 - Linux
-  - Ubuntu 16.04 x64
-  - Ubuntu 16.10 x64
-  - Ubuntu 14.04 x64
-  - Kali Linux
+  - Ubuntu 16.04 (xenial) Server Cloud Image
+  - Kali Linux 2017.1 VMware Image
+  - CentOS 7
+  - CoreOS Container OS
+  - VMware Photon OS

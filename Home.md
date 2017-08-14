@@ -11,6 +11,6 @@ Main resources:
 Contacts:
 
 * Warren MacEvoy wmacevoy@coloradomesa.edu - Lab supervisor
-* Joel Cressy - jtcressy@mavs.coloradomesa.edu Lab admin
-* Josh Mathews - joshfeltonm@gmail.com Assistant lab admin
+* Joel Cressy - jtcressy@mavs.coloradomesa.edu - CRL Lab admin
+* Josh Mathews - joshfeltonm@gmail.com - Robotics lab admin
 
